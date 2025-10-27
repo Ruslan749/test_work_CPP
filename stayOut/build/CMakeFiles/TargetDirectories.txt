@@ -1,0 +1,9 @@
+/home/ruslan/Документы/test_work_CPP/stayOut/build/CMakeFiles/main.dir
+/home/ruslan/Документы/test_work_CPP/stayOut/build/CMakeFiles/main_debug.dir
+/home/ruslan/Документы/test_work_CPP/stayOut/build/CMakeFiles/build.dir
+/home/ruslan/Документы/test_work_CPP/stayOut/build/CMakeFiles/debug.dir
+/home/ruslan/Документы/test_work_CPP/stayOut/build/CMakeFiles/run.dir
+/home/ruslan/Документы/test_work_CPP/stayOut/build/CMakeFiles/debug_run.dir
+/home/ruslan/Документы/test_work_CPP/stayOut/build/CMakeFiles/clean_all.dir
+/home/ruslan/Документы/test_work_CPP/stayOut/build/CMakeFiles/edit_cache.dir
+/home/ruslan/Документы/test_work_CPP/stayOut/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -pedantic -Wl,--dependency-file=CMakeFiles/main_debug.dir/link.d CMakeFiles/main_debug.dir/main.cpp.o CMakeFiles/main_debug.dir/contact.cpp.o CMakeFiles/main_debug.dir/phonebook.cpp.o -o main_debug
